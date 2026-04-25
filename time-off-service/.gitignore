@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+
+# SQLite Database
+data/*.db
+
+# Requirement analysis artifacts
+venv/
+*.pdf
+
+# Environment variables
+.env
